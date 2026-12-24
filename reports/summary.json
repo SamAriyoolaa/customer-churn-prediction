@@ -1,0 +1,207 @@
+{
+  "selected_model": "Logistic Regression (class weights)",
+  "metadata": {
+    "project": "customer-churn",
+    "model_name": "Logistic Regression (class weights)",
+    "threshold": 0.35993767247812486,
+    "threshold_objective": "f2",
+    "primary_metric": "f2",
+    "positive_label": "churns",
+    "schema": {
+      "numeric": {
+        "SeniorCitizen": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "tenure": {
+          "min": 0.0,
+          "max": 72.0
+        },
+        "MonthlyCharges": {
+          "min": 18.4,
+          "max": 118.75
+        },
+        "TotalCharges": {
+          "min": 0.0,
+          "max": 8684.8
+        }
+      },
+      "categorical": {
+        "gender": [
+          "Female",
+          "Male"
+        ],
+        "Partner": [
+          "No",
+          "Yes"
+        ],
+        "Dependents": [
+          "No",
+          "Yes"
+        ],
+        "PhoneService": [
+          "No",
+          "Yes"
+        ],
+        "MultipleLines": [
+          "No",
+          "No phone service",
+          "Yes"
+        ],
+        "InternetService": [
+          "DSL",
+          "Fiber optic",
+          "No"
+        ],
+        "OnlineSecurity": [
+          "No",
+          "No internet service",
+          "Yes"
+        ],
+        "OnlineBackup": [
+          "No",
+          "No internet service",
+          "Yes"
+        ],
+        "DeviceProtection": [
+          "No",
+          "No internet service",
+          "Yes"
+        ],
+        "TechSupport": [
+          "No",
+          "No internet service",
+          "Yes"
+        ],
+        "StreamingTV": [
+          "No",
+          "No internet service",
+          "Yes"
+        ],
+        "StreamingMovies": [
+          "No",
+          "No internet service",
+          "Yes"
+        ],
+        "Contract": [
+          "Month-to-month",
+          "One year",
+          "Two year"
+        ],
+        "PaperlessBilling": [
+          "No",
+          "Yes"
+        ],
+        "PaymentMethod": [
+          "Bank transfer (automatic)",
+          "Credit card (automatic)",
+          "Electronic check",
+          "Mailed check"
+        ]
+      },
+      "required": [
+        "tenure",
+        "MonthlyCharges",
+        "Contract",
+        "InternetService"
+      ]
+    },
+    "test_metrics": {
+      "threshold": 0.35993767247812486,
+      "accuracy": 0.680624556422995,
+      "balanced_accuracy": 0.7484564313208815,
+      "precision": 0.4489247311827957,
+      "recall": 0.893048128342246,
+      "f1": 0.5974955277280859,
+      "f2": 0.7455357142857143,
+      "roc_auc": 0.8441912733472836,
+      "pr_auc": 0.6498884754381
+    },
+    "trained_at": "2026-11-29T19:47:05+00:00",
+    "random_state": 42,
+    "n_train": 5634,
+    "n_test": 1409,
+    "quick_mode": false,
+    "versions": {
+      "python": "3.13.18",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.5"
+    }
+  },
+  "learning_curves": {
+    "Logistic Regression (class weights)": {
+      "train_size": [
+        375,
+        1220,
+        2065,
+        2910,
+        3756
+      ],
+      "train_mean": [
+        0.7644,
+        0.6909,
+        0.697,
+        0.6887,
+        0.6711
+      ],
+      "train_std": [
+        0.0118,
+        0.0071,
+        0.0044,
+        0.0032,
+        0.0021
+      ],
+      "val_mean": [
+        0.6047,
+        0.651,
+        0.6565,
+        0.6617,
+        0.6627
+      ],
+      "val_std": [
+        0.0059,
+        0.0042,
+        0.0074,
+        0.005,
+        0.0033
+      ]
+    },
+    "XGBoost (SMOTENC)": {
+      "train_size": [
+        375,
+        1220,
+        2065,
+        2910,
+        3756
+      ],
+      "train_mean": [
+        0.8802,
+        0.7636,
+        0.7349,
+        0.7123,
+        0.6904
+      ],
+      "train_std": [
+        0.0134,
+        0.0059,
+        0.0111,
+        0.0093,
+        0.0096
+      ],
+      "val_mean": [
+        0.6214,
+        0.6414,
+        0.6412,
+        0.6494,
+        0.6537
+      ],
+      "val_std": [
+        0.0019,
+        0.0144,
+        0.0166,
+        0.0197,
+        0.0222
+      ]
+    }
+  }
+}

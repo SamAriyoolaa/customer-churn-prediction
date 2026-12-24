@@ -1,0 +1,53 @@
+,importance
+MonthlyCharges,1.46667
+num_services,1.28806
+InternetService=DSL,1.15046
+InternetService=Fiber optic,1.13099
+contract_months,0.78896
+tenure_bucket=0-6m,0.51265
+TechSupport=Yes,0.42758
+tenure,0.41475
+OnlineSecurity=Yes,0.41182
+TechSupport=No,0.40811
+Contract=Two year,0.4001
+OnlineSecurity=No,0.39235
+clv_committed,0.33909
+PaperlessBilling=No,0.28985
+tenure_bucket=25-48m,0.28902
+tenure_bucket=13-24m,0.28526
+OnlineBackup=Yes,0.24221
+PaymentMethod=Mailed check,0.2307
+OnlineBackup=No,0.22275
+Dependents=Yes,0.22139
+TotalCharges,0.21915
+StreamingMovies=No internet service,0.21801
+InternetService=No,0.21801
+StreamingTV=No internet service,0.21801
+TechSupport=No internet service,0.21801
+DeviceProtection=No internet service,0.21801
+OnlineSecurity=No internet service,0.21801
+OnlineBackup=No internet service,0.21801
+num_streaming,0.19615
+Contract=Month-to-month,0.18081
+DeviceProtection=Yes,0.16798
+DeviceProtection=No,0.14851
+Partner=No,0.14139
+tenure_bucket=7-12m,0.1387
+PaymentMethod=Electronic check,0.13782
+has_protection_bundle,0.12835
+Partner=Yes,0.09608
+is_auto_pay,0.08275
+fiber_without_support,0.07984
+PaymentMethod=Bank transfer (automatic),0.07858
+PaymentMethod=Credit card (automatic),0.06602
+SeniorCitizen,0.06162
+PaperlessBilling=Yes,0.05237
+tenure_bucket=49m+,0.03715
+monthly_charge_per_service,0.02125
+Contract=One year,0.01819
+charge_drift,0.01645
+Dependents=No,0.01608
+StreamingMovies=No,0.0156
+StreamingTV=Yes,0.01375
+StreamingTV=No,0.00572
+StreamingMovies=Yes,0.00386
